@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>정석루 — Restaurant</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand">
+      <img src="https://via.placeholder.com/140x90?text=정석루" alt="정석루 logo" class="logo">
+      <div>
+        <h1>정석루</h1>
+        <p class="tagline">중식당 — 25년 전통</p>
+      </div>
+    </div>
+    <div class="meta">
+      <div class="rating">⭐ 4.26 <span class="muted">(방문자 리뷰 1,438)</span></div>
+      <a class="original" href="https://m.place.naver.com/restaurant/20309136/home" target="_blank" rel="noopener noreferrer">원본 페이지 (Naver Place)</a>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <!-- replace this with any high-res image you download -->
+      <img src="https://via.placeholder.com/1200x600?text=정석루+이미지" alt="정석루 이미지" class="hero-image">
+      <div class="quick">
+        <p><strong>주소:</strong> 인천 중구 연안부두로 59-1</p>
+        <p><strong>전화:</strong> <a href="tel:032-884-9000">032-884-9000</a></p>
+        <p><strong>영업시간:</strong> 영업 중 — 라스트오더 19:50</p>
+        <p><strong>편의:</strong> 주차</p>
+      </div>
+    </section>
+
+    <section class="about-card">
+      <h2>한줄 소개</h2>
+      <p>인천항 연안여객터미널 주차장 출입구 길건너편에 위치한 25년 전통 중식당입니다. (정보 출처: Naver Place)</p>
+      <p class="source muted">내용은 Naver Place에 올라온 정보를 기반으로 자동 수집했습니다.  [oai_citation:1‡m.place.naver.com](https://m.place.naver.com/restaurant/20309136/home)</p>
+    </section>
+
+    <section id="menu" class="card">
+      <h2>메뉴(예시)</h2>
+      <ul>
+        <li>짜장면 — 가격: 매장 표기</li>
+        <li>짬뽕 — 가격: 매장 표기</li>
+        <li>탕수육 — 가격: 매장 표기</li>
+        <li>해물 모듬 — 가격: 매장 표기</li>
+      </ul>
+      <p class="muted">정확한 메뉴/가격은 매장에 문의하세요.</p>
+    </section>
+
+    <section id="photos" class="card">
+      <h2>사진</h2>
+      <div class="photo-grid">
+        <!-- Replace src with real image URLs you prefer to use -->
+        <img src="https://via.placeholder.com/400x300?text=Photo+1" alt="정석루 사진1">
+        <img src="https://via.placeholder.com/400x300?text=Photo+2" alt="정석루 사진2">
+        <img src="https://via.placeholder.com/400x300?text=Photo+3" alt="정석루 사진3">
+      </div>
+      <p class="muted">이미지는 Naver Place의 업로드 사진을 참고해 교체하세요.  [oai_citation:2‡m.place.naver.com](https://m.place.naver.com/restaurant/20309136/home)</p>
+    </section>
+
+    <section id="map" class="card">
+      <h2>위치</h2>
+      <p>인천 중구 연안부두로 59-1</p>
+      <!-- quick map embed via Google Maps (optional). Replace coords with correct lat/lng if you have them -->
+      <iframe
+        title="정석루 위치"
+        src="https://www.google.com/maps?q=인천+중구+연안부두로+59-1&output=embed"
+        width="100%" height="300" frameborder="0" style="border:0"></iframe>
+    </section>
+
+    <section id="contact" class="card">
+      <h2>연락/찾아가기</h2>
+      <p><strong>전화:</strong> <a href="tel:032-884-9000">032-884-9000</a></p>
+      <p><strong>길찾기 (네비):</strong> <a href="https://m.place.naver.com/restaurant/20309136/home" target="_blank" rel="noopener noreferrer">네이버 플레이스 바로가기</a></p>
+    </section>
+
+    <footer class="card footer">
+      <p>이 페이지는 사용자의 요청으로 Naver Place 페이지 내용을 기반으로 구성되었습니다. 원본 정보: Naver Place.  [oai_citation:3‡m.place.naver.com](https://m.place.naver.com/restaurant/20309136/home)</p>
+      <p class="muted">© Copy site — edit images & menu details before publishing.</p>
+    </footer>
+  </main>
+
+</body>
+</html>
